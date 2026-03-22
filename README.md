@@ -45,7 +45,4 @@
 3. On the **Guest Devices**, tap **JOIN BACKROOM**.
 4. Adjust the **Pitch** and **Reverb** sliders; the Master Clock will automatically compensate for network jitter to keep all devices in phase.
 
----
 
-## ⚖ License
-Proprietary / Serious Endeavor

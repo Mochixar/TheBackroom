@@ -32,7 +32,7 @@
 ## 🛠 Setup & Installation
 
 1. **Prerequisites:** Install **NDK (Side by side)** and **CMake 3.22.1+** via Android Studio SDK Manager.
-2. **Clone:** `git clone https://github.com/sean/the-backroom.git`
+2. **Clone:** 
 3. **Sync:** Open in Android Studio and click **Sync Project with Gradle Files**.
 4. **Permissions:** Ensure `RECORD_AUDIO` and `INTERNET` permissions are granted on the physical device.
 

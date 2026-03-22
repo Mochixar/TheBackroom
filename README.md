@@ -28,14 +28,6 @@
 
 ---
 
-## 📦 Project Structure
-
-* `/app/src/main/cpp/native-lib.cpp`: High-speed DSP logic for pitch shifting and low-latency audio callbacks.
-* `/app/src/main/java/com/sean/thebackroom/BackroomManager.kt`: Master Clock PTP logic and WebSocket server/client management.
-* `/app/src/main/java/com/sean/thebackroom/MainActivity.kt`: UI ViewBinding and hardware microphone capture.
-* `/app/build.gradle.kts`: Module configuration for NDK and Ktor dependencies.
-
----
 
 ## 🛠 Setup & Installation
 

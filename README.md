@@ -1,4 +1,3 @@
-# README.md
 
 # The Backroom: High-Performance Synchronized Audio Engine
 
